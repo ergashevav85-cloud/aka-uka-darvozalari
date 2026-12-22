@@ -1,2 +1,1 @@
-# aka-uka
-Aka Uka Darvozalari sayti
+# Aka Uka Darvozalari
